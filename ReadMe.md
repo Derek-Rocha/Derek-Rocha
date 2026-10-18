@@ -1,4 +1,4 @@
-<hAlign="center">
+
   <h1 align="center"> Derek Alves</h1>
   <p align="center">
     <b>Estudante de Ciência da Computação | Analista de Dados & Desenvolvedor Full-Stack</b><br>
