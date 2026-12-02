@@ -78,3 +78,10 @@ Minha trajetória une vivência prática em Business Intelligence, ecossistema *
 <p align="center">
   <i>"Cada dia nos estudos é uma nova oportunidade de superar desafios e crescer profissionalmente."</i>
 </p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Derek-Rocha/Derek-Rocha/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Derek-Rocha/Derek-Rocha/output/github-contribution-grid-snake.svg" />
+    <img alt="Cobrinha das Contribuições" src="https://raw.githubusercontent.com/Derek-Rocha/Derek-Rocha/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
