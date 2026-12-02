@@ -20,7 +20,7 @@
 
 ### 🚀 Sobre Mim
 
-Tenho 22 anos, atuo como **Analista de Dados da Programação de Serviço na Águas de Manaus (Grupo Aegea)** e curso o 7º período de **Ciência da Computação**. 
+Tenho 22 anos, atuo como **Analista de Dados da Programação de Serviço na Águas de Manaus (Grupo Aegea)** 
 Minha trajetória une vivência prática em Business Intelligence, ecossistema Microsoft Power Platform (Power BI, Power Apps, Power Automate), consultas em SQL e desenvolvimento web moderno (Node.js, React, Next.js). Sou apaixonado por tecnologia, automação de processos e por criar sistemas escaláveis.
 
 ---
@@ -64,7 +64,7 @@ Minha trajetória une vivência prática em Business Intelligence, ecossistema M
 - **Business Intelligence & Dados:** Power BI, SQL, Modelagem de Bancos de Dados e Excel Avançado.
 - **Automação & Processos:** Power Apps, Power Automate e Otimização de Programação de Serviços.
 - **Desenvolvimento Web:** Node.js, React.js, Next.js, JavaScript (ES6+), HTML5 e CSS3.
-- **Infraestrutura & Hardware:** Redes de computadores, montagem e manutenção de PCs Gamers e corporativos.
+- **Infraestrutura & Hardware:** Redes de computadores, montagem e manutenção de PCs.
 
 ---
 
