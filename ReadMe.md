@@ -31,21 +31,37 @@ Minha trajetória une vivência prática em Business Intelligence, ecossistema *
 
 **Dados, BI & Bancos de Dados**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,supabase" alt="Dados e Bancos de Dados" />
+  <img src="https://skillicons.dev/icons?i=python" title="Python" alt="Python" width="45" />
+  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" width="45" />
+  <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" width="45" />
+  <img src="https://skillicons.dev/icons?i=supabase" title="Supabase" alt="Supabase" width="45" />
 </p>
 
 **Desenvolvimento Web, Mobile & Extensões**
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs,react,nextjs,flask,flutter,dart" alt="Desenvolvimento Web e Mobile" />
+  <img src="https://skillicons.dev/icons?i=html" title="HTML5" alt="HTML5" width="45" />
+  <img src="https://skillicons.dev/icons?i=css" title="CSS3" alt="CSS3" width="45" />
+  <img src="https://skillicons.dev/icons?i=js" title="JavaScript (ES6+)" alt="JavaScript" width="45" />
+  <img src="https://skillicons.dev/icons?i=tailwind" title="Tailwind CSS" alt="Tailwind CSS" width="45" />
+  <img src="https://skillicons.dev/icons?i=nodejs" title="Node.js" alt="Node.js" width="45" />
+  <img src="https://skillicons.dev/icons?i=react" title="React.js" alt="React" width="45" />
+  <img src="https://skillicons.dev/icons?i=nextjs" title="Next.js" alt="Next.js" width="45" />
+  <img src="https://skillicons.dev/icons?i=flask" title="Flask (Python)" alt="Flask" width="45" />
+  <img src="https://skillicons.dev/icons?i=flutter" title="Flutter" alt="Flutter" width="45" />
+  <img src="https://skillicons.dev/icons?i=dart" title="Dart" alt="Dart" width="45" />
 </p>
 
 **Ferramentas, Automação & Ambiente**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,powershell,vercel,windows" alt="Ferramentas e Infraestrutura" />
+  <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" width="45" />
+  <img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="GitHub" width="45" />
+  <img src="https://skillicons.dev/icons?i=vscode" title="Visual Studio Code" alt="VS Code" width="45" />
+  <img src="https://skillicons.dev/icons?i=powershell" title="PowerShell" alt="PowerShell" width="45" />
+  <img src="https://skillicons.dev/icons?i=vercel" title="Vercel" alt="Vercel" width="45" />
+  <img src="https://skillicons.dev/icons?i=windows" title="Windows" alt="Windows" width="45" />
 </p>
 
 </div>
-
 ---
 
 ### 📊 Principais Competências
