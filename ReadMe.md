@@ -52,7 +52,7 @@ Minha trajetória une vivência prática em Business Intelligence, ecossistema M
 <p>
   <img alt="Git" title="Git" width="35" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;&nbsp;
   <img alt="Vercel" title="Vercel" width="35" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" />&nbsp;&nbsp;
-  <img alt="VS Code" title="VS Code" width="35" height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+  <img src="https://skillicons.dev/icons?i=git,vercel,vscode" alt="Ferramentas e Infraestrutura" />
 </p>
 
 ---
