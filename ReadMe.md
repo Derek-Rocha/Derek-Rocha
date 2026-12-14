@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Derek Alves</h1>
   <p>
-    <b>Estudante de Ciência da Computação | Analista de Dados & Desenvolvedor Full-Stack</b><br>
+    <b>Estudante de Ciência da Computação | Analista da Programação de Serviço & Desenvolvedor Full-Stack</b><br>
     Transformando dados em inteligência estratégica, automações e soluções web escaláveis.
   </p>
 
