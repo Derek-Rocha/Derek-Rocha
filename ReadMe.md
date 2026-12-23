@@ -85,3 +85,8 @@ Minha trajetória une vivência prática em Business Intelligence, ecossistema *
     <img alt="Cobrinha das Contribuições" src="https://raw.githubusercontent.com/Derek-Rocha/Derek-Rocha/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Derek-Rocha/Derek-Rocha/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Derek-Rocha/Derek-Rocha/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man comendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/Derek-Rocha/Derek-Rocha/output/pacman-contribution-graph.svg">
+</picture>
