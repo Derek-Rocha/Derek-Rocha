@@ -35,7 +35,7 @@ Minha trajetória une vivência prática em Business Intelligence, ecossistema *
   <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" width="45" />
   <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" width="45" />
   <img src="https://skillicons.dev/icons?i=supabase" title="Supabase" alt="Supabase" width="45" />
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" title="Databricks (em aprendizado)" alt="Databricks (em aprendizado)" />
+  <img src="https://cdn.simpleicons.org/databricks/FF3621" title="Databricks (em aprendizado)" alt="Databricks (em aprendizado)" width="45" />
 </p>
 <p><i>Databricks: em aprendizado (curso em andamento)</i></p>
 
