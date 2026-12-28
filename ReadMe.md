@@ -35,7 +35,9 @@ Minha trajetória une vivência prática em Business Intelligence, ecossistema *
   <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" width="45" />
   <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" width="45" />
   <img src="https://skillicons.dev/icons?i=supabase" title="Supabase" alt="Supabase" width="45" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" title="Databricks (em aprendizado)" alt="Databricks (em aprendizado)" />
 </p>
+<p><i>Databricks: em aprendizado (curso em andamento)</i></p>
 
 **Desenvolvimento Web, Mobile & Extensões**
 <p>
@@ -68,7 +70,7 @@ Minha trajetória une vivência prática em Business Intelligence, ecossistema *
 
 | Área | Tecnologias & Entregas |
 | :--- | :--- |
-| **📈 Dados & Business Intelligence** | Power BI, Python, SQL (PostgreSQL / MySQL), Supabase, Modelagem de Dados e Excel Avançado. |
+| **📈 Dados & Business Intelligence** | Power BI, Python, SQL (PostgreSQL / MySQL), Supabase, Modelagem de Dados e Excel Avançado. Databricks em aprendizado. |
 | **⚡ Automação & Operações** | Power Apps, Power Automate, PowerShell, Extensões de Navegador (Manifest V3) e Otimização de Rotas/Serviços. |
 | **💻 Desenvolvimento Full-Stack** | React.js, Next.js, Node.js, Flask, Flutter (Dart), Tailwind CSS, JavaScript (ES6+), HTML5 e CSS3. |
 | **🛠️ Infraestrutura & Deploy** | Git, GitHub, Vercel, VS Code, Redes de Computadores, Montagem e Manutenção de Hardware. |
